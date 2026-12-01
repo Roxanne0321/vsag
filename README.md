@@ -9,9 +9,10 @@
 This repository hosts the **proof-of-concept and research prototype implementation** of the **SINDI**, an efficient algorithm for **Approximate Maximum Inner Product Search** (AMIPS) on sparse vectors. It was proposed in the paper *"SINDI: An Efficient Index for Sparse Vector Approximate Maximum Inner Product Search"*.
 
 ⚠️ **Note for Practitioners:**  
-The SINDI index has been **fully integrated into the [VSAG](https://github.com/antgroup/vsag) framework**, which provides a **production-grade implementation** with ongoing maintenance, cross-version compatibility, and Python/C++ APIs.  
-For deployment, benchmarking, or large-scale production scenarios, please refer to the  
-**`Sindi` index within the VSAG repository** instead of this prototype.
+The SINDI index has been **fully integrated into the [VSAG](https://github.com/antgroup/vsag) framework**, which provides a **production-grade implementation** with ongoing maintenance, cross-version compatibility, and Python/C++ APIs.
+
+- **Deployment, production, or large-scale scenarios:** please refer to the **`Sindi` index in the [VSAG repository](https://github.com/antgroup/vsag)**.
+- **Benchmarking, testing, or performance evaluation:** we recommend using **this `sparse` branch** ([Roxanne0321/vsag@sparse](https://github.com/Roxanne0321/vsag/tree/sparse)). The main VSAG repository has accumulated a large amount of business logic and is now considerably slower than earlier versions, so it is no longer a suitable benchmarking baseline.
 
 ---
 
