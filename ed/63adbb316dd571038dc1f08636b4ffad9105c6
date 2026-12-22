@@ -1,0 +1,87 @@
+src/algorithm/uhg/uhg.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-106
+docs/schemas/uhg.schema.json
+  s_0adc321b6ce86a::t_95e427053a1091 1-228
+README.md
+  s_0adc321b6ce86a::t_5327c36447b615 63
+docs/docs/en/src/SUMMARY.md
+  s_0adc321b6ce86a::t_f905dc3ad5f9a2 43
+tools/uhg_benchmark/requirements.txt
+  s_0adc321b6ce86a::t_78bd1fc6187d15 1-3
+tools/uhg_benchmark/CMakeLists.txt
+  s_0adc321b6ce86a::t_1c05eb42adf933 1-2,5-21
+  s_0adc321b6ce86a::t_913eefd1adf122 3-4
+tools/uhg_benchmark/compare.py
+  s_0adc321b6ce86a::t_1a44ffab2eb382 1-78
+tools/uhg_benchmark/main.cpp
+  s_0adc321b6ce86a::t_902eeb6df5b309 1-770
+.github/scripts/validate-doc-schemas.test.mjs
+  s_0adc321b6ce86a::t_b6a356cb3997f5 104-126
+docs/landing/llms.txt
+  s_0adc321b6ce86a::t_dd5cb15f69cd05 75
+src/factory/index_creators.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 30,96-101,138
+include/vsag/index.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 71-72
+tools/uhg_benchmark/verify_gold.py
+  s_0adc321b6ce86a::t_0c00f4f8cc6943 1-43
+src/algorithm/CMakeLists.txt
+  s_0adc321b6ce86a::t_350ec9a976b76e 16,37
+src/algorithm/uhg/uhg.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-792
+  s_0adc321b6ce86a::t_f65fb7e87457b4 793
+src/constants.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 22
+docs/schemas/index-build.schema.json
+  s_0adc321b6ce86a::t_95e427053a1091 77,95
+docs/docs/zh/src/indexes/uhg.md
+  s_0adc321b6ce86a::t_913eefd1adf122 89,93
+  s_0adc321b6ce86a::t_4e1ec9ce8b9f26 116-122
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-88,90-92,94-115
+include/vsag/constants.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 26
+examples/cpp/CMakeLists.txt
+  s_0adc321b6ce86a::t_bae98f24803f65 189-191
+tools/uhg_benchmark/report.py
+  s_0adc321b6ce86a::t_d594a9bb5d543f 1-125
+src/algorithm/uhg/uhg_test.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-528
+docs/docs/en/src/indexes/uhg.md
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-77,79-88,90-92,94-115
+  s_0adc321b6ce86a::t_ebd2c4f668fcb3 116-122
+  s_0adc321b6ce86a::t_913eefd1adf122 78,89,93
+docs/docs/zh/src/SUMMARY.md
+  s_0adc321b6ce86a::t_fcd422c4f6fb1c 43
+docs/schemas/index-search.schema.json
+  s_0adc321b6ce86a::t_95e427053a1091 30-32,64
+examples/cpp/116_index_uhg.cpp
+  s_0adc321b6ce86a::t_5aaa28b990aa07 1-68
+tools/uhg_benchmark/README.md
+  s_0adc321b6ce86a::t_928933e7a4dd28 1-26
+.github/scripts/validate-doc-schemas.mjs
+  s_0adc321b6ce86a::t_95e427053a1091 15,111
+src/algorithm/uhg/CMakeLists.txt
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "ed63adbb316dd571038dc1f08636b4ffad9105c6",
+  "prompts": {},
+  "sessions": {
+    "s_0adc321b6ce86a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c98-75eb-7653-a3bf-126e7f8f54c4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_350ec9a976b76e": 2,
+    "t_913eefd1adf122": 3,
+    "t_95e427053a1091": 2,
+    "t_dd5cb15f69cd05": 2
+  }
+}
