@@ -1,0 +1,43 @@
+docs/docs/en/src/indexes/uhg.md
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-115
+src/constants.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 22
+include/vsag/index.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 71-72
+include/vsag/constants.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 26
+src/algorithm/uhg/uhg.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-786
+src/algorithm/uhg/uhg.h
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-106
+src/factory/index_creators.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 30,96-101,138
+docs/docs/zh/src/indexes/uhg.md
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-115
+src/algorithm/uhg/uhg_test.cpp
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-528
+src/algorithm/CMakeLists.txt
+  s_0adc321b6ce86a::t_350ec9a976b76e 16,37
+src/algorithm/uhg/CMakeLists.txt
+  s_0adc321b6ce86a::t_350ec9a976b76e 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "cd1895a3e9f551447fc096073a97997e9e94c993",
+  "prompts": {},
+  "sessions": {
+    "s_0adc321b6ce86a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c98-75eb-7653-a3bf-126e7f8f54c4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Roxanne <liruoxvan020321@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_350ec9a976b76e": 2,
+    "t_4294374b24c009": 2
+  }
+}
