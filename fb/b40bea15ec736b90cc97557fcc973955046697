@@ -1,0 +1,34 @@
+docs/docs/en/src/indexes/sindi.md
+  s_fdd185f9cf8f44::t_e89e416fc54529 232
+src/algorithm/sindi/sindi.cpp
+  s_fdd185f9cf8f44::t_e89e416fc54529 796-798
+  s_fdd185f9cf8f44::t_f83c0c9b1cc3c3 801-802
+src/algorithm/sindi/sindi_test.cpp
+  s_fdd185f9cf8f44::t_e89e416fc54529 3138-3157
+  s_fdd185f9cf8f44::t_404d34829d8a3e 21
+  s_fdd185f9cf8f44::t_21fa786e05220f 2934
+  s_fdd185f9cf8f44::t_5656d2017e47a2 2962-2965,2974,3014,3016,3079,3098
+docs/docs/zh/src/indexes/sindi.md
+  s_fdd185f9cf8f44::t_e89e416fc54529 232
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.2",
+  "base_commit_sha": "fbb40bea15ec736b90cc97557fcc973955046697",
+  "prompts": {},
+  "sessions": {
+    "s_fdd185f9cf8f44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2c5-6ff4-7b20-9600-35fc349d2025",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Roxanne <liruoxvan020321@qq.com>"
+    }
+  },
+  "trace_turns": {
+    "t_21fa786e05220f": 3,
+    "t_404d34829d8a3e": 3,
+    "t_e89e416fc54529": 3
+  }
+}
